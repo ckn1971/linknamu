@@ -1,0 +1,49 @@
+// 페이지에 보여줄 프로필과 링크 목록. 이 파일만 고치면 내용이 바뀐다.
+
+export type Profile = {
+  name: string;
+  bio: string;
+  /** public/ 기준 경로 또는 외부 이미지 URL */
+  avatar: string;
+};
+
+export type LinkItem = {
+  /** 클릭 수 집계 키. 한 번 정한 뒤에는 바꾸지 않는다 (바꾸면 집계가 0부터 다시 시작). */
+  id: string;
+  title: string;
+  url: string;
+  description?: string;
+};
+
+// ── 보여주기용 더미 값 ─────────────────────────────────────────
+// 실제 내용은 나중에 채운다. 사진은 public/profile.svg(더미)를 교체하거나 avatar 경로를 바꾼다.
+// 링크 url은 example.com 더미 주소다.
+
+export const profile: Profile = {
+  name: "조경남",
+  bio: "세계 최강 바이브 코더",
+  avatar: "/profile.svg",
+};
+
+export const links: LinkItem[] = [
+  {
+    id: "github",
+    title: "GitHub",
+    url: "https://example.com/github",
+    description: "코드 저장소",
+  },
+  {
+    id: "blog",
+    title: "블로그",
+    url: "https://example.com/blog",
+    description: "개발 기록",
+  },
+  {
+    id: "instagram",
+    title: "Instagram",
+    url: "https://example.com/instagram",
+    description: "일상 기록",
+  },
+];
+
+export const linkIds = new Set(links.map((link) => link.id));

@@ -24,7 +24,7 @@ export type LinkItem = {
 export const profile: Profile = {
   name: "조경남 (趙京男)",
   englishName: "Elon Cho",
-  bio: "풀스택개발자/SQL성능튜닝/DA/Road Cyclist\n\n요즘은 AI 개발에 푹 빠져 있고\nAI를 이용한 SQL 튜닝에도 관심이 많아요",
+  bio: "풀스택개발자/SQL튜닝/DA/Road Cyclist\n\n요즘은 AI 개발에 푹 빠져 있고\nAI를 이용한 SQL 튜닝에도 관심이 많아요",
   avatar: "/ckn71.jpg",
 };
 

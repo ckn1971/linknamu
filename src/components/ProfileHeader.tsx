@@ -16,7 +16,12 @@ export default function ProfileHeader({ profile }: { profile: Profile }) {
         className="aspect-square w-3/5 max-w-56 rounded-full object-cover shadow-lg ring-4 ring-white dark:ring-neutral-800"
       />
       <h1 className="mt-6 text-2xl font-bold tracking-tight">{profile.name}</h1>
-      <p className="mt-2 text-base text-neutral-600 dark:text-neutral-400">
+      {profile.englishName && (
+        <p lang="en" className="mt-0.5 text-lg font-semibold text-neutral-700 dark:text-neutral-300">
+          {profile.englishName}
+        </p>
+      )}
+      <p className="mt-2text-base text-neutral-600 dark:text-neutral-400">
         {profile.bio}
       </p>
     </header>

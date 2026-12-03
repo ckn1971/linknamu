@@ -2,6 +2,8 @@
 
 export type Profile = {
   name: string;
+  /** 한글 이름 아래에 조금 작게 표시하는 영어 이름 */
+  englishName?: string;
   bio: string;
   /** public/ 기준 경로 또는 외부 이미지 URL */
   avatar: string;
@@ -21,6 +23,7 @@ export type LinkItem = {
 
 export const profile: Profile = {
   name: "조경남",
+  englishName: "Elon Cho",
   bio: "세계 최강 바이브 코더",
   avatar: "/profile.svg",
 };

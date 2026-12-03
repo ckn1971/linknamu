@@ -41,12 +41,6 @@ export const links: LinkItem[] = [
     url: "https://blog.naver.com/ckn71",
     description: "개발 기록",
   },
-  {
-    id: "instagram",
-    title: "Instagram",
-    url: "https://example.com/instagram",
-    description: "일상 기록",
-  },
 ];
 
 export const linkIds = new Set(links.map((link) => link.id));

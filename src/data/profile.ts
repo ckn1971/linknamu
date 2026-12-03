@@ -38,7 +38,7 @@ export const links: LinkItem[] = [
   {
     id: "blog",
     title: "블로그",
-    url: "https://example.com/blog",
+    url: "https://blog.naver.com/ckn71",
     description: "개발 기록",
   },
   {

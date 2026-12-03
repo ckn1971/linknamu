@@ -3,7 +3,40 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+
   body {
-    @apply bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100;
+    @apply min-h-dvh bg-[#fff8f1] text-stone-800 dark:bg-[#17120f] dark:text-stone-100;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* 화면 전체에 고정되는 따뜻한 그라데이션 배경.
+     글래스 카드가 비쳐 보일 수 있도록 은은한 색 덩어리(살구·복숭아)를 두 군데 얹는다.
+     background-attachment: fixed는 모바일 사파리에서 무시되므로 고정 레이어로 깐다. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(60% 40% at 88% 8%, rgba(255, 190, 150, 0.55), transparent 70%),
+      radial-gradient(55% 40% at 8% 92%, rgba(255, 205, 170, 0.6), transparent 70%),
+      linear-gradient(165deg, #fffaf3 0%, #fff2e7 45%, #ffe3d0 100%);
+  }
+  html.dark body::before {
+    background:
+      radial-gradient(60% 40% at 88% 8%, rgba(234, 140, 85, 0.16), transparent 70%),
+      radial-gradient(55% 40% at 8% 92%, rgba(200, 110, 70, 0.14), transparent 70%),
+      linear-gradient(165deg, #17120f 0%, #1e1612 50%, #291b14 100%);
+  }
+
+  ::selection {
+    @apply bg-orange-200/80 text-stone-900;
   }
 }

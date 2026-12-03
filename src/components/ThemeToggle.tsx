@@ -34,7 +34,7 @@ export default function ThemeToggle() {
       onClick={toggle}
       aria-label={label}
       title={label}
-      className="rounded-full border border-neutral-200 bg-white p-2.5 text-neutral-700 shadow-sm transition hover:bg-neutral-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-500 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-200 dark:hover:bg-neutral-800"
+      className="rounded-full border border-white/70 bg-white/45 p-2.5 text-stone-600 shadow-[0_6px_18px_-8px_rgba(124,64,28,0.35)] backdrop-blur-xl transition duration-300 hover:bg-white/70 hover:text-stone-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-400 dark:border-white/10 dark:bg-white/[0.06] dark:text-stone-300 dark:shadow-none dark:hover:bg-white/[0.12] dark:hover:text-white"
     >
       {/* 테마를 알기 전에도 버튼 크기가 변하지 않게 아이콘 자리를 고정한다. */}
       <span className="block h-5 w-5" aria-hidden>

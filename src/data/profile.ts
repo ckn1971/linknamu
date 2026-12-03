@@ -22,10 +22,10 @@ export type LinkItem = {
 // 링크 url은 example.com 더미 주소다.
 
 export const profile: Profile = {
-  name: "조경남",
+  name: "조경남 (趙京男)",
   englishName: "Elon Cho",
-  bio: "세계 최강 바이브 코더",
-  avatar: "/profile.svg",
+  bio: "풀스택개발자/SQL성능튜닝/DA/Road Cyclist\n\n요즘은 AI 개발에 푹 빠져 있고\nAI를 이용한 SQL 튜닝에도 관심이 많아요",
+  avatar: "/ckn71.jpg",
 };
 
 export const links: LinkItem[] = [

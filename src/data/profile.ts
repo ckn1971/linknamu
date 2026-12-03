@@ -32,7 +32,7 @@ export const links: LinkItem[] = [
   {
     id: "github",
     title: "GitHub",
-    url: "https://example.com/github",
+    url: "https://github.com/ckn1971/linknamu",
     description: "코드 저장소",
   },
   {
